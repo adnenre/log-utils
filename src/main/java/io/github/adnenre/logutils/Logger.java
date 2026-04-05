@@ -10,6 +10,7 @@ package io.github.adnenre.logutils;
  * </p>
  * <p>
  * Example usage:
+ * </p>
  * 
  * <pre>
  * Logger.info("Application started");
@@ -21,7 +22,7 @@ package io.github.adnenre.logutils;
  * Logger.emptyLine();
  * Logger.plain("Plain text");
  * </pre>
- * </p>
+ * 
  *
  * @author Adnen Rebaï
  * @version 1.0.0

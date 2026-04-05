@@ -1,0 +1,46 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'21'
+-sourcepath
+'C:/Users/adnen/OneDrive/Desktop/2026/java-projects/log-utils/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/adnen/OneDrive/Desktop/2026/java-projects/log-utils/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'log-utils 1.0.0 API'
+-use
+-version
+-windowtitle
+'log-utils 1.0.0 API'
+io.github.adnenre.logutils
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\src\main\java = 1775356980007
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\allclasses-index.html = 1775358409704
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\allpackages-index.html = 1775358409707
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\copy.svg = 1775358409742
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\element-list = 1775358409648
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\help-doc.html = 1775358409736
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\index-all.html = 1775358409724
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\index.html = 1775358409730
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\javadoc.bat = 1775358369700
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\link.svg = 1775358409743
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\member-search-index.js = 1775358409712
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\module-search-index.js = 1775358409709
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\overview-tree.html = 1775358409683
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\package-search-index.js = 1775358409710
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\script.js = 1775358409741
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\search-page.js = 1775358409746
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\search.html = 1775358409727
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\search.js = 1775358409745
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\stylesheet.css = 1775358409739
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\tag-search-index.js = 1775358409713
+C:\Users\adnen\OneDrive\Desktop\2026\java-projects\log-utils\target\site\apidocs\type-search-index.js = 1775358409711
