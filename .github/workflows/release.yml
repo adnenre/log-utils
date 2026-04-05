@@ -7,7 +7,7 @@ on:
   workflow_dispatch: # Allow manual trigger
 
 jobs:
-  publish:
+  build-and-deploy:
     runs-on: ubuntu-latest
 
     steps:
@@ -26,6 +26,9 @@ jobs:
           path: ~/.m2
           key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
           restore-keys: ${{ runner.os }}-m2
+
+      - name: Run tests
+        run: mvn test
 
       - name: Import GPG key
         uses: crazy-max/ghaction-import-gpg@v6
@@ -48,5 +51,5 @@ jobs:
           </settings>
           EOF
 
-      - name: Publish to Maven Central
+      - name: Deploy to Maven Central
         run: mvn deploy -DskipTests -Dgpg.passphrase=${{ secrets.GPG_PASSPHRASE }}
