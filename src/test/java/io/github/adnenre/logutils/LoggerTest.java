@@ -15,6 +15,7 @@ public class LoggerTest {
     private final ByteArrayOutputStream errContent = new ByteArrayOutputStream();
     private final PrintStream originalOut = System.out;
     private final PrintStream originalErr = System.err;
+    private final String LS = System.lineSeparator();
 
     @Before
     public void setUpStreams() {
@@ -32,97 +33,97 @@ public class LoggerTest {
     @Test
     public void testInfo() {
         Logger.info("Test info");
-        assertEquals("[INFO] Test info\r\n", outContent.toString());
+        assertEquals("[INFO] Test info" + LS, outContent.toString());
     }
 
     @Test
     public void testSuccess() {
         Logger.success("Test success");
-        assertEquals("[SUCCESS] Test success\r\n", outContent.toString());
+        assertEquals("[SUCCESS] Test success" + LS, outContent.toString());
     }
 
     @Test
     public void testWarning() {
         Logger.warning("Test warning");
-        assertEquals("[WARNING] Test warning\r\n", outContent.toString());
+        assertEquals("[WARNING] Test warning" + LS, outContent.toString());
     }
 
     @Test
     public void testDanger() {
         Logger.danger("Test danger");
-        assertEquals("[DANGER] Test danger\r\n", errContent.toString());
+        assertEquals("[DANGER] Test danger" + LS, errContent.toString());
     }
 
     @Test
     public void testPlain() {
         Logger.plain("Plain message");
-        assertEquals("Plain message\r\n", outContent.toString());
+        assertEquals("Plain message" + LS, outContent.toString());
     }
 
     @Test
     public void testEmptyLine() {
         Logger.emptyLine();
-        assertEquals("\r\n", outContent.toString());
+        assertEquals(LS, outContent.toString());
     }
 
     @Test
     public void testSeparator() {
         Logger.separator(5, '-');
-        assertEquals("-----\r\n", outContent.toString());
+        assertEquals("-----" + LS, outContent.toString());
     }
 
     @Test
     public void testBannerDefaultWidth() {
         Logger.banner("Welcome to Log Utils Demo");
-        String expected = "==================================================\r\n" +
-                "=                                                =\r\n" +
-                "=           Welcome to Log Utils Demo            =\r\n" +
-                "=                                                =\r\n" +
-                "==================================================\r\n";
+        String expected = "==================================================" + LS +
+                "=                                                =" + LS +
+                "=           Welcome to Log Utils Demo            =" + LS +
+                "=                                                =" + LS +
+                "==================================================" + LS;
         assertEquals(expected, outContent.toString());
     }
 
     @Test
     public void testBannerCustomWidth() {
         Logger.banner("Custom Banner", 40, '*');
-        String expected = "****************************************\r\n" +
-                "*                                      *\r\n" +
-                "*            Custom Banner             *\r\n" +
-                "*                                      *\r\n" +
-                "****************************************\r\n";
+        String expected = "****************************************" + LS +
+                "*                                      *" + LS +
+                "*            Custom Banner             *" + LS +
+                "*                                      *" + LS +
+                "****************************************" + LS;
         assertEquals(expected, outContent.toString());
     }
 
     @Test
     public void testBannerWithLongTitle() {
         Logger.banner("This title is way too long for this small banner", 20, '+');
-        String expected = "++++++++++++++++++++\r\n" +
-                "+                  +\r\n" +
-                "+ This title is way+\r\n" +
-                "+                  +\r\n" +
-                "++++++++++++++++++++\r\n";
+        String expected = "++++++++++++++++++++" + LS +
+                "+                  +" + LS +
+                "+ This title is way+" + LS +
+                "+                  +" + LS +
+                "++++++++++++++++++++" + LS;
         assertEquals(expected, outContent.toString());
     }
 
     @Test
     public void testBannerShortTitle() {
         Logger.banner("OK", 10, '#');
-        String expected = "##########\r\n" +
-                "#        #\r\n" +
-                "#   OK   #\r\n" +
-                "#        #\r\n" +
-                "##########\r\n";
+        String expected = "##########" + LS +
+                "#        #" + LS +
+                "#   OK   #" + LS +
+                "#        #" + LS +
+                "##########" + LS;
         assertEquals(expected, outContent.toString());
     }
 
     @Test
     public void testBannerMinWidth() {
         Logger.banner("X", 4, '=');
-        String expected = "====\r\n" +
-                "=  =\r\n" +
-                "= X=\r\n" +
-                "=  =\r\n" +
-                "====\r\n";
+        String expected = "====" + LS +
+                "=  =" + LS +
+                "= X=" + LS +
+                "=  =" + LS +
+                "====" + LS;
         assertEquals(expected, outContent.toString());
     }
 
